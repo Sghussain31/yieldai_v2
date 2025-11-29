@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YieldAI Pro</title>
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1>{{ welcome_message }}</h1>
+    <p>{{ recommendation_engine }}</p>
+    
+    <button onclick="getLocation()">Get My Location</button>
+    <div id="map"></div>
+
+    <script>
+        function getLocation() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(showPosition);
+            } else {
+                alert("Geolocation is not supported by this browser.");
+            }
+        }
+
+        function showPosition(position) {
+            const lat = position.coords.latitude;
+            const lon = position.coords.longitude;
+            const latlon = new google.maps.LatLng(lat, lon)
+            const mapholder = document.getElementById('map')
+            mapholder.style.height = '250px';
+            mapholder.style.width = '500px';
+
+            const myOptions = {
+                center:latlon,zoom:14,
+                mapTypeId:google.maps.MapTypeId.ROADMAP,
+                mapTypeControl:false,
+                navigationControlOptions:{style:google.maps.NavigationControlStyle.SMALL}
+            }
+            
+            const map = new google.maps.Map(document.getElementById("map"), myOptions);
+            const marker = new google.maps.Marker({position:latlon,map:map,title:"You are here!"});
+        }
+    </script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
+</body>
+</html>

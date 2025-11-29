@@ -1,0 +1,83 @@
+{
+  "common": {
+    "name": "नाम",
+    "phone": "फोन",
+    "username": "उपयोगकर्ता नाम",
+    "password": "पासवर्ड",
+    "location": "स्थान",
+    "district": "जिला",
+    "village": "गाँव",
+    "landSize": "जमीन का आकार (एकड़)",
+    "soilType": "मिट्टी का प्रकार",
+    "mainCrop": "मुख्य फसल",
+    "submit": "जमा करें",
+    "submitting": "सबमिट हो रहा है...",
+    "next": "अगला",
+    "back": "वापस",
+    "skip": "छोड़ें",
+    "error": "त्रुटि",
+    "home": "होम",
+    "history": "इतिहास",
+    "settings": "सेटिंग्स"
+  },
+  "login": {
+    "title": "लॉग इन करें",
+    "subtitle": "वापसी पर स्वागत है!",
+    "button": "लॉग इन करें",
+    "loading": "लॉग इन हो रहा है...",
+    "noAccount": "खाता नहीं है? साइन अप करें",
+    "error": {
+      "missingFields": "कृपया उपयोगकर्ता नाम और पासवर्ड दोनों दर्ज करें।",
+      "invalidCredentials": "अमान्य उपयोगकर्ता नाम या पासवर्ड।"
+    }
+  },
+  "signup": {
+    "title": "स्मार्ट सॉइल एडवाइजरी में आपका स्वागत है",
+    "subtitle": "आइए अपने खेत की प्रोफ़ाइल सेट करें",
+    "askName": "आपका नाम क्या है?",
+    "askPhone": "आपका फोन नंबर क्या है?",
+    "askUsername": "आप अपना उपयोगकर्ता नाम क्या रखना चाहेंगे?",
+    "askPassword": "कृपया एक मजबूत पासवर्ड चुनें।",
+    "askLocation": "आपका स्थान क्या है? कृपया अपना जिला और गाँव बताएं।",
+    "askLandSize": "आपकी जमीन का आकार एकड़ में क्या है?",
+    "askSoilType": "आपकी मिट्टी किस प्रकार की है?",
+    "askMainCrop": "आपकी मुख्य फसल क्या है?",
+    "speakNow": "अभी बोलें",
+    "listening": "सुन रहे हैं...",
+    "processing": "प्रसंस्करण...",
+    "pleaseSpeak": "कृपया अपना उत्तर बोलें",
+    "successTitle": "पंजीकरण सफल",
+    "successMessage": "अब आप अपने नए खाते से लॉग इन कर सकते हैं।"
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "farmSummary": "आपका खेत सारांश",
+    "recommendedForYou": "आपके लिए सुझाव",
+    "featuredProducts": "विशेष उत्पाद",
+    "viewAll": "सभी देखें",
+    "nutrientInput": "पोषक तत्व इनपुट सिफारिश के लिए",
+    "nitrogen": "नाइट्रोजन (एन)",
+    "phosphorus": "फास्फोरस (पी)",
+    "potassium": "पोटेशियम (के)",
+    "getRecommendation": "सिफारिश प्राप्त करें",
+    "predictedYield": "अनुमानित उपज",
+    "cropAdvice": "फसल सलाह",
+    "fertilizerAdvice": "उर्वरक सिफारिश",
+    "error": {
+      "missingNutrients": "कृपया नाइट्रोजन, फास्फोरस और पोटेशियम के लिए मान दर्ज करें।"
+    }
+  },
+  "history": {
+    "title": "इतिहास",
+    "noHistory": "अभी तक कोई इतिहास नहीं",
+    "viewDetails": "विवरण देखें"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "language": "भाषा",
+    "profile": "प्रोफ़ाइल",
+    "about": "के बारे में",
+    "version": "संस्करण 1.0.0"
+  }
+}
+
